@@ -14,7 +14,7 @@ We surely cannot expect everyone to become a bioinformatician (even AI needs to 
 
 **The solution**
 
-The general idea would be to create a user friendly platform where all this data can be sorted by organ, disease, condition, sex, life stage, machine\tool, and which papers last used it concluding what if any. It would be a secondary use of health data, aka real world data, which already exists but as user friendly as possible.
+The general idea would be to create a user friendly platform where all this data can be sorted by organ, disease, condition, sex, life stage, machine\tool, and which papers last used it concluding what if any. It would be a secondary use of health data, aka real world data, which already exists but this should be as user friendly as possible.
 
 The biggest issue to create it atm is privacy and accessibility, so as of now I will focus on a prototype that tries to fill the gap in women's health records, a wildly understudied niche till very recetly.
 
