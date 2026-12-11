@@ -1,7 +1,9 @@
 **Women's Health Life-Stage Data**
 
 **Author**: Francesca Reghenzi 
+
 **Idea conceived: 10 December 2026**  
+
 Status: idea and feasibility stage
 
 **The problem**
